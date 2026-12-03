@@ -58,6 +58,7 @@ Service and leadership
 * [PLoS computational biology](https://journals.plos.org/ploscompbiol/)
 * [Bioinformatics](https://academic.oup.com/bioinformatics)
 * [Briefings in Bioinformatics](https://academic.oup.com/bib)
+* [Communications Chemistry](https://www.nature.com/commschem/)
 * [Digital Discovery](https://pubs.rsc.org/en/journals/journalissues/dd)
 * [International Journal of Biological Macromolecules](https://www.sciencedirect.com/journal/international-journal-of-biological-macromolecules)
 * [Expert Systems With Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications)
